@@ -35,18 +35,18 @@ export const Header = () => {
                     : "bg-transparent"
             }`}
         >
-            <div className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12 flex items-center justify-between h-24">
+            <div className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12 flex items-center justify-between h-28 sm:h-32">
                 <Link to="/" data-testid="logo-link" className="block">
-                    <Logo variant="dark" size="md" />
+                    <Logo variant="dark" size="lg" />
                 </Link>
 
-                <nav className="hidden lg:flex items-center gap-10">
+                <nav className="hidden lg:flex items-center gap-7">
                     {navLinks.map((l) => (
                         <a
                             key={l.href}
                             href={buildHref(l.href)}
                             data-testid={`nav-link-${l.label.toLowerCase()}`}
-                            className="font-body text-sm text-[#0A0A0A] hover:text-[#0047FF] transition-colors duration-300 relative group"
+                            className="font-body text-xs uppercase tracking-[0.18em] text-[#0A0A0A] hover:text-[#0047FF] transition-colors duration-300 relative group"
                         >
                             {l.label}
                             <span className="absolute -bottom-1 left-0 w-0 h-px bg-[#0047FF] group-hover:w-full transition-all duration-300" />
@@ -57,9 +57,9 @@ export const Header = () => {
                 <a
                     href="tel:+919741908073"
                     data-testid="header-call-button"
-                    className="hidden lg:inline-flex items-center gap-2 bg-[#0A0A0A] hover:bg-[#0047FF] text-white px-6 py-3 text-sm font-medium tracking-wide transition-all duration-300 hover:-translate-y-0.5"
+                    className="hidden lg:inline-flex items-center gap-2 bg-[#0A0A0A] hover:bg-[#0047FF] text-white px-5 py-2.5 text-xs font-medium tracking-wide transition-all duration-300 hover:-translate-y-0.5"
                 >
-                    <Phone size={14} strokeWidth={2} />
+                    <Phone size={13} strokeWidth={2} />
                     +91 97419 08073
                 </a>
 
