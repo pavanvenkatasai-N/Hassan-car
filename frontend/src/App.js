@@ -9,6 +9,7 @@ import { Testimonials } from "./components/Testimonials";
 import { About } from "./components/About";
 import { Contact } from "./components/Contact";
 import { Footer } from "./components/Footer";
+import { WhatsAppButton } from "./components/WhatsAppButton";
 import { useReveal } from "./hooks/useReveal";
 
 const Home = () => {
@@ -26,6 +27,7 @@ const Home = () => {
                 <Contact />
             </main>
             <Footer />
+            <WhatsAppButton />
         </div>
     );
 };

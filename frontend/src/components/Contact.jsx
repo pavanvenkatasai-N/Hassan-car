@@ -181,6 +181,43 @@ export const Contact = () => {
                         </div>
                     </div>
                 </div>
+
+                {/* Map */}
+                <div
+                    data-testid="contact-map-block"
+                    className="reveal mt-12 relative bg-[#F8F9FA] border border-gray-200 overflow-hidden"
+                >
+                    <div className="absolute top-0 left-0 right-0 z-10 px-6 sm:px-8 py-5 bg-gradient-to-b from-white/95 to-white/0 pointer-events-none">
+                        <div className="flex items-center justify-between">
+                            <div>
+                                <span className="font-body text-[10px] uppercase tracking-[0.28em] text-[#0047FF]">
+                                    ✦ Find Us
+                                </span>
+                                <div className="font-heading text-lg sm:text-xl font-medium tracking-tight text-[#0A0A0A] mt-1">
+                                    Thanniruhalla, Hassan
+                                </div>
+                            </div>
+                            <a
+                                href="https://maps.google.com/?q=Thanniruhalla+Hassan+Karnataka"
+                                target="_blank"
+                                rel="noreferrer"
+                                data-testid="contact-map-open-link"
+                                className="pointer-events-auto hidden sm:inline-flex items-center gap-2 bg-[#0A0A0A] hover:bg-[#0047FF] text-white px-5 py-2.5 text-xs font-medium tracking-wide transition-colors duration-300"
+                            >
+                                Open in Maps ↗
+                            </a>
+                        </div>
+                    </div>
+                    <iframe
+                        title="Hasanamba Car Decor — Hassan, Karnataka"
+                        data-testid="contact-map-iframe"
+                        src="https://www.google.com/maps?q=Thanniruhalla,Hassan,Karnataka&output=embed"
+                        className="w-full h-[380px] sm:h-[480px] grayscale-[35%] hover:grayscale-0 transition-all duration-700"
+                        loading="lazy"
+                        referrerPolicy="no-referrer-when-downgrade"
+                        allowFullScreen
+                    />
+                </div>
             </div>
         </section>
     );

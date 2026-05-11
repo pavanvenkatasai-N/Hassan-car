@@ -12,7 +12,7 @@ const works = [
         title: "BMW 7 Series — Hi-Fi Build",
         category: "Premium Audio",
         image:
-            "https://images.unsplash.com/photo-1758411898478-4f7e70d533d9?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzNDR8MHwxfHNlYXJjaHwzfHxjYXIlMjBhdWRpbyUyMHN5c3RlbXxlbnwwfHx8fDE3Nzg0ODI4OTV8MA&ixlib=rb-4.1.0&q=85",
+            "https://images.unsplash.com/photo-1601362840469-51e4d8d58785?auto=format&fit=crop&w=1200&q=80",
         size: "lg:col-span-5 min-h-[310px]",
     },
     {
@@ -36,7 +36,7 @@ const works = [
         title: "Audi RS — Ambient Signature",
         category: "Advanced Lighting",
         image:
-            "https://images.unsplash.com/photo-1494976388531-d1058494cdd8?auto=format&fit=crop&w=1200&q=80",
+            "https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1200&q=80",
         size: "lg:col-span-6 min-h-[380px]",
     },
 ];
