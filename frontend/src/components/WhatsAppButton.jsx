@@ -12,7 +12,7 @@ export const WhatsAppButton = () => {
     }, []);
 
     const message = encodeURIComponent(
-        "Hello Hasanamba Car Decor, I'd like to enquire about your services."
+        "Hello Honour Sports, I'd like to enquire about your services."
     );
 
     return (

@@ -1,4 +1,5 @@
 import "@/App.css";
+import { useEffect } from "react";
 import { BrowserRouter, Routes, Route } from "react-router-dom";
 import { Header } from "./components/Header";
 import { Hero } from "./components/Hero";
@@ -35,6 +36,9 @@ const Home = () => {
 };
 
 function App() {
+    useEffect(() => {
+        document.title = "Honour Sports — Premium Car Stereo & Styling, Hassan";
+    }, []);
     return (
         <div className="App">
             <BrowserRouter>

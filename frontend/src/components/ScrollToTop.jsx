@@ -1,11 +1,13 @@
-import { useEffect } from "react";
+import { useLayoutEffect } from "react";
 import { useLocation } from "react-router-dom";
 
 export const ScrollToTop = () => {
     const { pathname, hash } = useLocation();
-    useEffect(() => {
+    useLayoutEffect(() => {
         if (hash) return;
-        window.scrollTo({ top: 0, behavior: "instant" });
+        window.scrollTo(0, 0);
+        // Re-assert after layout (images / reveal may shift)
+        requestAnimationFrame(() => window.scrollTo(0, 0));
     }, [pathname, hash]);
     return null;
 };
