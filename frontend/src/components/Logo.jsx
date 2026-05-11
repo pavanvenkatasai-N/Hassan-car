@@ -1,5 +1,5 @@
 const LOGO_URL =
-    "https://customer-assets.emergentagent.com/job_hasanamba-premium/artifacts/wmsmeicy_65F027B6-99E7-4799-B4EF-D024A7697472.png";
+    "https://customer-assets.emergentagent.com/job_hasanamba-premium/artifacts/q27sbh4x_a7559733-ec86-40b1-89e0-f91eebb668ff.png";
 
 export const Logo = ({ variant = "dark", size = "md" }) => {
     const sizes = {
