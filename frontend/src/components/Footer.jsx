@@ -1,3 +1,4 @@
+import { Logo } from "./Logo";
 export const Footer = () => {
     return (
         <footer
@@ -7,19 +8,7 @@ export const Footer = () => {
             <div className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12">
                 <div className="grid grid-cols-1 md:grid-cols-12 gap-10 items-start">
                     <div className="md:col-span-5">
-                        <div className="flex items-center gap-3">
-                            <div className="w-10 h-10 bg-[#0047FF] flex items-center justify-center">
-                                <span className="font-heading text-white text-lg font-semibold">H</span>
-                            </div>
-                            <div>
-                                <div className="font-heading text-base font-semibold tracking-tight">
-                                    Hasanamba Car Decor
-                                </div>
-                                <div className="font-body text-[10px] uppercase tracking-[0.22em] text-white/50 mt-1">
-                                    A Boutique Atelier · Est. Premium
-                                </div>
-                            </div>
-                        </div>
+                        <Logo variant="light" size="sm" />
                         <p className="mt-5 font-body text-sm text-white/60 max-w-sm leading-relaxed">
                             Premium audio, custom interiors, ceramic detailing and ambient
                             lighting — engineered in Hassan, Karnataka.
@@ -58,7 +47,7 @@ export const Footer = () => {
 
                 <div className="mt-14 pt-8 border-t border-white/10 flex flex-col md:flex-row items-center justify-between gap-4">
                     <span className="font-body text-xs text-white/45 tracking-wide">
-                        © {new Date().getFullYear()} Hasanamba Car Decor. All rights reserved.
+                        © {new Date().getFullYear()} Honour Sports. All rights reserved.
                     </span>
                     <span className="font-body text-xs text-white/45 tracking-wide">
                         Crafted with obsession in Hassan, Karnataka.

@@ -1,51 +1,6 @@
-import { Speaker, Armchair, Sparkles, Lightbulb, ArrowUpRight } from "lucide-react";
-
-const services = [
-    {
-        id: "audio",
-        no: "01",
-        title: "Premium Audio Systems",
-        desc: "Tuned-to-room acoustics with reference-grade amplifiers, subwoofers and DSP for concert-hall clarity inside your cabin.",
-        icon: Speaker,
-        image:
-            "https://images.unsplash.com/photo-1758411898478-4f7e70d533d9?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzNDR8MHwxfHNlYXJjaHwzfHxjYXIlMjBhdWRpbyUyMHN5c3RlbXxlbnwwfHx8fDE3Nzg0ODI4OTV8MA&ixlib=rb-4.1.0&q=85",
-        span: "lg:col-span-7",
-        height: "min-h-[420px]",
-    },
-    {
-        id: "interior",
-        no: "02",
-        title: "Custom Car Interiors",
-        desc: "Italian leather, alcantara, hand-stitched dashboards. Bespoke cabins designed around the way you drive.",
-        icon: Armchair,
-        image:
-            "https://images.unsplash.com/photo-1599912027667-755b68b4dd3b?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzNDR8MHwxfHNlYXJjaHwxfHxsdXh1cnklMjBjYXIlMjBpbnRlcmlvcnxlbnwwfHx8fDE3Nzg0ODI4OTV8MA&ixlib=rb-4.1.0&q=85",
-        span: "lg:col-span-5",
-        height: "min-h-[420px]",
-    },
-    {
-        id: "detailing",
-        no: "03",
-        title: "Professional Detailing",
-        desc: "Multi-stage paint correction, ceramic coatings and a mirror-finish process trusted by collectors.",
-        icon: Sparkles,
-        image:
-            "https://images.pexels.com/photos/14231701/pexels-photo-14231701.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-        span: "lg:col-span-5",
-        height: "min-h-[380px]",
-    },
-    {
-        id: "lighting",
-        no: "04",
-        title: "Advanced Lighting",
-        desc: "LED matrix headlamps, sequential signatures and ambient cabin lighting curated to set the mood, every time.",
-        icon: Lightbulb,
-        image:
-            "https://images.unsplash.com/photo-1494976388531-d1058494cdd8?auto=format&fit=crop&w=1200&q=80",
-        span: "lg:col-span-7",
-        height: "min-h-[380px]",
-    },
-];
+import { Link } from "react-router-dom";
+import { ArrowUpRight } from "lucide-react";
+import { SERVICE_LIST } from "../data/services";
 
 export const Services = () => {
     return (
@@ -74,7 +29,7 @@ export const Services = () => {
                 </div>
 
                 <div className="grid grid-cols-1 lg:grid-cols-12 gap-6">
-                    {services.map((s, i) => (
+                    {SERVICE_LIST.map((s, i) => (
                         <ServiceCard key={s.id} service={s} index={i} />
                     ))}
                 </div>
@@ -86,9 +41,10 @@ export const Services = () => {
 const ServiceCard = ({ service, index }) => {
     const Icon = service.icon;
     return (
-        <article
+        <Link
+            to={`/services/${service.id}`}
             data-testid={`service-card-${service.id}`}
-            className={`reveal group relative ${service.span} ${service.height} overflow-hidden bg-[#F8F9FA] border border-gray-200 hover:border-[#0047FF]/40 transition-all duration-500`}
+            className={`reveal group relative ${service.span} ${service.height} overflow-hidden bg-[#F8F9FA] border border-gray-200 hover:border-[#0047FF]/40 transition-all duration-500 block`}
             style={{ transitionDelay: `${index * 60}ms` }}
         >
             <img
@@ -100,9 +56,7 @@ const ServiceCard = ({ service, index }) => {
 
             <div className="relative h-full flex flex-col justify-between p-8 sm:p-10 text-white">
                 <div className="flex items-start justify-between">
-                    <span className="font-body text-xs font-semibold tracking-[0.2em]">
-                        {service.no}
-                    </span>
+                    <span className="font-body text-xs font-semibold tracking-[0.2em]">{service.no}</span>
                     <div className="w-11 h-11 bg-white/10 backdrop-blur-xl border border-white/20 flex items-center justify-center group-hover:bg-[#0047FF] group-hover:border-[#0047FF] transition-all duration-500">
                         <Icon size={18} strokeWidth={1.5} />
                     </div>
@@ -118,18 +72,15 @@ const ServiceCard = ({ service, index }) => {
                     <p className="font-body text-sm sm:text-base text-white/75 leading-relaxed mb-6">
                         {service.desc}
                     </p>
-                    <div
+                    <span
                         data-testid={`service-cta-${service.id}`}
                         className="inline-flex items-center gap-2 font-body text-xs uppercase tracking-[0.22em] text-white group-hover:text-[#0047FF] transition-colors duration-300"
                     >
-                        Learn More
-                        <ArrowUpRight
-                            size={14}
-                            className="group-hover:rotate-45 transition-transform duration-300"
-                        />
-                    </div>
+                        View Details
+                        <ArrowUpRight size={14} className="group-hover:rotate-45 transition-transform duration-300" />
+                    </span>
                 </div>
             </div>
-        </article>
+        </Link>
     );
 };

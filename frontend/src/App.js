@@ -10,6 +10,8 @@ import { About } from "./components/About";
 import { Contact } from "./components/Contact";
 import { Footer } from "./components/Footer";
 import { WhatsAppButton } from "./components/WhatsAppButton";
+import { ScrollToTop } from "./components/ScrollToTop";
+import { ServiceDetail } from "./pages/ServiceDetail";
 import { useReveal } from "./hooks/useReveal";
 
 const Home = () => {
@@ -36,8 +38,10 @@ function App() {
     return (
         <div className="App">
             <BrowserRouter>
+                <ScrollToTop />
                 <Routes>
                     <Route path="/" element={<Home />} />
+                    <Route path="/services/:id" element={<ServiceDetail />} />
                 </Routes>
             </BrowserRouter>
         </div>

@@ -55,7 +55,7 @@ export const Hero = () => {
                                         Bespoke / 2025
                                     </span>
                                     <span className="font-heading text-sm tracking-tight">
-                                        Hasanamba ✦ HC-001
+                                        Honour Sports ✦ HS-001
                                     </span>
                                 </div>
                             </div>
