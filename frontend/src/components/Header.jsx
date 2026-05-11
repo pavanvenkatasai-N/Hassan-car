@@ -35,8 +35,8 @@ export const Header = () => {
                     : "bg-transparent"
             }`}
         >
-            <div className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12 flex items-center justify-between h-28 sm:h-32">
-                <Link to="/" data-testid="logo-link" className="block">
+            <div className="max-w-7xl mx-auto pl-2 pr-4 sm:px-8 lg:px-12 flex items-center justify-between h-28 sm:h-32">
+                <Link to="/" data-testid="logo-link" className="block -ml-2 sm:-ml-3">
                     <Logo variant="dark" size="lg" />
                 </Link>
 
