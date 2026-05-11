@@ -8,8 +8,8 @@ export const Footer = () => {
             <div className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12">
                 <div className="grid grid-cols-1 md:grid-cols-12 gap-10 items-start">
                     <div className="md:col-span-5">
-                        <Logo variant="light" size="sm" />
-                        <p className="mt-5 font-body text-sm text-white/60 max-w-sm leading-relaxed">
+                        <Logo variant="light" size="md" />
+                        <p className="mt-6 font-body text-sm text-white/60 max-w-sm leading-relaxed">
                             Premium audio, custom interiors, ceramic detailing and ambient
                             lighting — engineered in Hassan, Karnataka.
                         </p>
