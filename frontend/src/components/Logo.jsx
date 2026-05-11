@@ -1,5 +1,5 @@
 const LOGO_URL =
-    "https://customer-assets.emergentagent.com/job_hasanamba-premium/artifacts/d6sploxk_WhatsApp%20Image%202026-05-11%20at%204.23.57%20PM.jpeg";
+    "https://customer-assets.emergentagent.com/job_hasanamba-premium/artifacts/wmsmeicy_65F027B6-99E7-4799-B4EF-D024A7697472.png";
 
 export const Logo = ({ variant = "dark", size = "md" }) => {
     const sizes = {
@@ -9,36 +9,26 @@ export const Logo = ({ variant = "dark", size = "md" }) => {
     };
     const cls = sizes[size] || sizes.md;
 
-    // Dark variant = used on dark backgrounds (e.g. footer).
-    // Image has a white background, so on dark surfaces we render a wordmark instead.
+    // Footer / dark surface — tight white plaque so the logo artwork reads.
     if (variant === "light") {
         return (
-            <div className="flex flex-col items-start leading-none gap-2">
-                <div className="font-heading text-2xl sm:text-3xl font-semibold tracking-[0.16em] text-white">
-                    HASANAMBA
-                </div>
-                <div className="flex items-center gap-2 text-[#0047FF]">
-                    <span className="h-px w-3 bg-current opacity-60" />
-                    <span className="h-px w-1.5 bg-current" />
-                    <span className="font-heading text-[11px] font-semibold uppercase tracking-[0.32em] text-[#0047FF]">
-                        Car Decor
-                    </span>
-                    <span className="h-px w-1.5 bg-current" />
-                    <span className="h-px w-3 bg-current opacity-60" />
-                </div>
+            <div className="inline-flex bg-white px-2 py-1 shadow-[0_6px_24px_rgba(0,0,0,0.18)]">
+                <img
+                    src={LOGO_URL}
+                    alt="Hasanamba Car Decor"
+                    data-testid="brand-logo-image-light"
+                    className={`${cls} w-auto object-contain block`}
+                />
             </div>
         );
     }
 
-    // On the white header, multiply-blend strips the image's white background
-    // so only the blue car + black wordmark remain — no visible white box.
     return (
         <img
             src={LOGO_URL}
             alt="Hasanamba Car Decor"
             data-testid="brand-logo-image"
             className={`${cls} w-auto object-contain block`}
-            style={{ mixBlendMode: "multiply" }}
         />
     );
 };
