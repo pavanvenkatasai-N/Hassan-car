@@ -6,7 +6,7 @@ const hours = [
 ];
 
 const socials = [
-    { label: "Instagram", icon: Instagram, href: "https://instagram.com/honour.sports", handle: "@honour.sports" },
+    { label: "Instagram", icon: Instagram, href: "https://www.instagram.com/hasanamba_car_decor_/", handle: "@hasanamba_car_decor_" },
     { label: "Facebook", icon: Facebook, href: "https://facebook.com/HonourSports", handle: "/HonourSports" },
 ];
 
