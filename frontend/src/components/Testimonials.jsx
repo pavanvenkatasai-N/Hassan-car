@@ -12,7 +12,7 @@ const reviews = [
     {
         id: "t2",
         quote:
-            "Hasanamba Car Decor rebuilt my BMW's interior in tan leather and burl wood. Showroom couldn't believe it was an aftermarket job.",
+            "Honour Sports rebuilt my BMW's interior in tan leather and burl wood. Showroom couldn't believe it was an aftermarket job.",
         name: "Aishwarya Hegde",
         title: "Architect",
         location: "Mangaluru",

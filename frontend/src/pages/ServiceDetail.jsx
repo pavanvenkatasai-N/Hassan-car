@@ -95,7 +95,7 @@ export const ServiceDetail = () => {
                         />
                         <div className="absolute bottom-5 left-5 right-5 flex items-center justify-between text-white">
                             <span className="font-body text-[10px] uppercase tracking-[0.28em] bg-black/40 backdrop-blur px-3 py-1.5">
-                                Hasanamba Car Decor · {service.title}
+                                Honour Sports · {service.title}
                             </span>
                         </div>
                     </div>

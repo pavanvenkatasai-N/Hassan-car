@@ -1,6 +1,9 @@
 const LOGO_URL =
     "https://customer-assets.emergentagent.com/job_hasanamba-premium/artifacts/q27sbh4x_a7559733-ec86-40b1-89e0-f91eebb668ff.png";
 
+const LOGO_URL_DARK =
+    "https://customer-assets.emergentagent.com/job_hasanamba-premium/artifacts/ff1k47wn_c22ae48c-6ab4-4b30-b405-a2eae559c350.png";
+
 export const Logo = ({ variant = "dark", size = "md" }) => {
     const sizes = {
         sm: "h-14 sm:h-16",
@@ -9,24 +12,22 @@ export const Logo = ({ variant = "dark", size = "md" }) => {
     };
     const cls = sizes[size] || sizes.md;
 
-    // Footer / dark surface — tight white plaque so the logo artwork reads.
+    // Footer / dark surface — uses the dark-background designed logo (transparent PNG)
     if (variant === "light") {
         return (
-            <div className="inline-flex bg-white px-2 py-1 shadow-[0_6px_24px_rgba(0,0,0,0.18)]">
-                <img
-                    src={LOGO_URL}
-                    alt="Hasanamba Car Decor"
-                    data-testid="brand-logo-image-light"
-                    className={`${cls} w-auto object-contain block`}
-                />
-            </div>
+            <img
+                src={LOGO_URL_DARK}
+                alt="Honour Sports Car Decor"
+                data-testid="brand-logo-image-light"
+                className={`${cls} w-auto object-contain block`}
+            />
         );
     }
 
     return (
         <img
             src={LOGO_URL}
-            alt="Hasanamba Car Decor"
+            alt="Honour Sports Car Decor"
             data-testid="brand-logo-image"
             className={`${cls} w-auto object-contain block`}
         />

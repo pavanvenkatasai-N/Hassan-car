@@ -15,7 +15,7 @@ export const QuoteRequestForm = ({ serviceTitle = "" }) => {
     const handleSubmit = (e) => {
         e.preventDefault();
         const lines = [
-            `Hello Hasanamba Car Decor,`,
+            `Hello Honour Sports,`,
             ``,
             `I'd like a quote for: ${serviceTitle || "your services"}.`,
             ``,
