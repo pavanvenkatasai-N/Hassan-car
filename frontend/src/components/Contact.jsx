@@ -7,7 +7,7 @@ const hours = [
 
 const socials = [
     { label: "Instagram", icon: Instagram, href: "https://www.instagram.com/hasanamba_car_decor_/", handle: "@hasanamba_car_decor_" },
-    { label: "Facebook", icon: Facebook, href: "https://facebook.com/HonourSports", handle: "/HonourSports" },
+    { label: "Facebook", icon: Facebook, href: "https://facebook.com/HasanambaCarDecor", handle: "/HasanambaCarDecor" },
 ];
 
 export const Contact = () => {
@@ -70,7 +70,7 @@ export const Contact = () => {
                         </div>
                         <div>
                             <div className="font-heading text-2xl sm:text-3xl font-light tracking-tight text-[#0A0A0A]">
-                                Honour Sports
+                                Hasanamba Car Decor
                             </div>
                             <div
                                 data-testid="contact-address"
@@ -125,7 +125,7 @@ export const Contact = () => {
 
                     {/* Email */}
                     <a
-                        href="mailto:hello@honoursports.in"
+                        href="mailto:hasanambacardecor@gmail.com"
                         data-testid="contact-email-block"
                         className="reveal lg:col-span-4 group bg-[#F8F9FA] border border-gray-200 hover:border-[#0047FF]/40 p-8 flex flex-col gap-5 transition-colors duration-500"
                     >
@@ -139,7 +139,7 @@ export const Contact = () => {
                             data-testid="contact-email"
                             className="font-heading text-xl sm:text-2xl font-light tracking-tight text-[#0A0A0A] group-hover:text-[#0047FF] transition-colors duration-300 break-all"
                         >
-                            hello@honoursports.in
+                            hasanambacardecor@gmail.com
                         </div>
                         <span className="font-body text-xs text-[#4B5563]">
                             Replies within one business day.
@@ -209,7 +209,7 @@ export const Contact = () => {
                         </div>
                     </div>
                     <iframe
-                        title="Honour Sports — Hassan, Karnataka"
+                        title="Hasanamba Car Decor — Hassan, Karnataka"
                         data-testid="contact-map-iframe"
                         src="https://www.google.com/maps?q=Thanniruhalla,Hassan,Karnataka&output=embed"
                         className="w-full h-[380px] sm:h-[480px] grayscale-[35%] hover:grayscale-0 transition-all duration-700"

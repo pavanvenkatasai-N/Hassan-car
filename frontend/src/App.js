@@ -37,7 +37,7 @@ const Home = () => {
 
 function App() {
     useEffect(() => {
-        document.title = "Honour Sports — Premium Car Stereo & Styling, Hassan";
+        document.title = "Hasanamba Car Decor — Premium Car Stereo & Styling, Hassan";
     }, []);
     return (
         <div className="App">

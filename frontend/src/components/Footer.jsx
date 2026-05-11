@@ -47,7 +47,7 @@ export const Footer = () => {
 
                 <div className="mt-14 pt-8 border-t border-white/10 flex flex-col md:flex-row items-center justify-between gap-4">
                     <span className="font-body text-xs text-white/45 tracking-wide">
-                        © {new Date().getFullYear()} Honour Sports. All rights reserved.
+                        © {new Date().getFullYear()} Hasanamba Car Decor. All rights reserved.
                     </span>
                     <span className="font-body text-xs text-white/45 tracking-wide">
                         Crafted with obsession in Hassan, Karnataka.

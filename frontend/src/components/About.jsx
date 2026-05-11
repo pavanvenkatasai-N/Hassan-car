@@ -40,7 +40,7 @@ export const About = () => {
                             built in <span className="font-quote italic text-[#0047FF]">Hassan</span>.
                         </h2>
                         <p className="mt-8 font-body text-base sm:text-lg text-white/70 leading-relaxed">
-                            For over a decade, Honour Sports has quietly become the
+                            For over a decade, Hasanamba Car Decor has quietly become the
                             destination of choice for discerning car owners across Karnataka.
                             We don't accept walk-in volume work — every project is scoped,
                             designed, and finished as a one-of-one collaboration with you.
